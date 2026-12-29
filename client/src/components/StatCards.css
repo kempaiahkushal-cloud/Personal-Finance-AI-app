@@ -1,0 +1,22 @@
+.stats {
+  display: grid; gap: var(--sp-4);
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: var(--sp-4);
+}
+.stat { display: flex; align-items: center; gap: var(--sp-4); padding: var(--sp-5); }
+.stat__icon {
+  width: 44px; height: 44px; flex: none; border-radius: 12px;
+  display: grid; place-items: center;
+  background: var(--muted); color: var(--fg-muted);
+}
+.stat__value { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; margin-top: 2px; }
+.stat__sub { font-size: 12px; color: var(--fg-faint); margin-top: 2px; }
+
+.stat--income  .stat__icon { color: var(--success); background: rgba(52,211,153,.10); }
+.stat--expense .stat__icon { color: var(--danger);  background: rgba(248,113,113,.10); }
+.stat--forecast { border-color: rgba(245,158,11,.35); }
+.stat--forecast .stat__icon { color: var(--primary); background: rgba(245,158,11,.12); }
+.stat--forecast .stat__value { color: var(--primary); }
+
+@media (max-width: 1024px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px)  { .stats { grid-template-columns: 1fr; } }

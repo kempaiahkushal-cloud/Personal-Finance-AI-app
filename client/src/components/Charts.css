@@ -1,0 +1,19 @@
+.chart { padding: var(--sp-5); }
+.chart__head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: var(--sp-4); }
+.chart__title { font-size: 15px; }
+.chart__hint { font-size: 12px; color: var(--fg-faint); }
+
+.chart__legend { display: flex; gap: var(--sp-4); margin-top: var(--sp-3); font-size: 12px; color: var(--fg-muted); }
+.chart__legend span { display: inline-flex; align-items: center; gap: 6px; }
+.chart__legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+/* tooltip */
+.tt {
+  background: var(--bg-elev); border: 1px solid var(--border-strong);
+  border-radius: 10px; padding: 10px 12px; box-shadow: var(--shadow); min-width: 150px;
+}
+.tt__label { font-size: 12px; color: var(--fg-faint); margin-bottom: 6px; }
+.tt__row { display: flex; align-items: center; gap: 8px; font-size: 13px; padding: 2px 0; }
+.tt__dot { width: 9px; height: 9px; border-radius: 3px; }
+.tt__nm { color: var(--fg-muted); }
+.tt__val { margin-left: auto; font-weight: 600; }

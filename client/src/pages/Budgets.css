@@ -1,0 +1,56 @@
+.bud-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--sp-4); flex-wrap: wrap; margin-bottom: var(--sp-4);
+}
+.bud-month {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--card); color: var(--fg); font-size: 13.5px;
+}
+.bud-month input {
+  background: none; border: none; color: var(--fg); font-family: inherit; font-size: 13.5px;
+  color-scheme: dark;
+}
+
+/* summary card */
+.bud-summary { display: grid; grid-template-columns: 1fr auto; gap: var(--sp-4); align-items: center; margin-bottom: var(--sp-4); }
+.bud-summary__spent { font-size: 26px; font-weight: 600; letter-spacing: -.02em; }
+.bud-summary__spent small { color: var(--fg-muted); font-size: 14px; font-weight: 400; }
+.bud-summary__meta { text-align: right; }
+.bud-summary__rem { font-size: 15px; font-weight: 600; }
+.bud-summary__rem.neg { color: var(--danger); }
+.bud-summary__rem.pos { color: var(--success); }
+.bud-bar { grid-column: 1 / -1; height: 10px; border-radius: 6px; background: var(--bg); overflow: hidden; }
+.bud-bar span { display: block; height: 100%; border-radius: 6px; transition: width .4s ease; }
+
+/* grid of budget cards */
+.bud-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--sp-4); }
+.bud-card { padding: var(--sp-4); }
+.bud-card__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.bud-card__cat { display: flex; align-items: center; gap: 9px; font-weight: 600; font-size: 14.5px; text-transform: capitalize; }
+.bud-card__dot { width: 11px; height: 11px; border-radius: 50%; }
+.bud-card__actions { display: flex; gap: 2px; }
+
+.bud-card__nums { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+.bud-card__spent { font-size: 18px; font-weight: 600; }
+.bud-card__limit { font-size: 13px; color: var(--fg-muted); }
+.bud-prog { height: 8px; border-radius: 5px; background: var(--bg); overflow: hidden; }
+.bud-prog span { display: block; height: 100%; border-radius: 5px; transition: width .4s ease; }
+.bud-prog span.ok { background: var(--success); }
+.bud-prog span.warn { background: var(--primary); }
+.bud-prog span.over { background: var(--danger); }
+.bud-card__foot { display: flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 12.5px; }
+.bud-card__foot.ok { color: var(--fg-muted); }
+.bud-card__foot.over { color: var(--danger); }
+
+/* set-budget form */
+.bud-set { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; }
+.bud-set .field { margin: 0; }
+.bud-set .field__label { margin-bottom: 5px; }
+.bud-set .select, .bud-set .tx-input { min-width: 150px; }
+
+.bud-edit { display: flex; gap: 6px; align-items: center; }
+.bud-edit input {
+  width: 110px; padding: 6px 8px; background: var(--bg); border: 1px solid var(--primary);
+  border-radius: 8px; color: var(--fg); font-family: inherit; font-size: 14px;
+}

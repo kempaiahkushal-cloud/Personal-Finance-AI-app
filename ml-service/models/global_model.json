@@ -1,0 +1,62 @@
+{
+  "model": {
+    "coef": [
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406,
+      0.05656807185087406
+    ],
+    "intercept": -2980.9278555713668,
+    "background_mean": [
+      -8.745141363201234e-15,
+      17.655982905982867,
+      0.0,
+      300.6639316239316,
+      -28.64700854700851,
+      -40.18290598290594,
+      97.33119658119658,
+      155.12239316239317,
+      -900.8028205128205
+    ],
+    "features": [
+      "trend_rent",
+      "trend_groceries",
+      "trend_dining",
+      "trend_utilities",
+      "trend_subscriptions",
+      "trend_transport",
+      "trend_health",
+      "trend_shopping",
+      "trend_other"
+    ]
+  },
+  "report": {
+    "clients": [
+      {
+        "client": "client_1",
+        "userId": "client_1",
+        "n_train_samples": 13,
+        "n_transactions": 372
+      },
+      {
+        "client": "client_2",
+        "userId": "client_2",
+        "n_train_samples": 13,
+        "n_transactions": 654
+      },
+      {
+        "client": "client_3",
+        "userId": "client_3",
+        "n_train_samples": 13,
+        "n_transactions": 1099
+      }
+    ],
+    "n_clients": 3,
+    "aggregation": "FedAvg (sample-weighted mean of local weight vectors)"
+  }
+}

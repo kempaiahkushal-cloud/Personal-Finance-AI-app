@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+ml-service/models/*.pkl
+ml-service/models/*.joblib
+
+# Build / editor
+client/dist/
+client/build/
+.DS_Store
+.vscode/
+.idea/
+
+# Keep generated data out of git noise (regenerate with generate_data.py)
+data/transactions_all.json
+data/transactions_all.csv
+data/summary.json
+data/clients/*.csv
+.demo-logs/
+
+# Local tool/editor config — .mcp.json holds live API keys, never commit it
+.mcp.json
+.claude/

@@ -1,0 +1,19 @@
+.fc { padding: var(--sp-5); }
+.fc__head { display: flex; align-items: center; justify-content: space-between; }
+.fc__pill { color: var(--primary); background: rgba(245,158,11,.10); border-color: rgba(245,158,11,.3); }
+.fc__horizon { font-size: 12px; color: var(--fg-faint); }
+
+.fc__value { font-size: 40px; font-weight: 700; letter-spacing: -0.03em; color: var(--primary); margin: var(--sp-3) 0 var(--sp-2); }
+
+.fc__delta { display: flex; align-items: center; gap: 8px; color: var(--fg-faint); margin-bottom: var(--sp-5); }
+.fc__base { font-size: 13px; }
+.fc__chip { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; }
+.fc__chip.up { color: var(--danger); background: rgba(248,113,113,.12); }
+.fc__chip.down { color: var(--success); background: rgba(52,211,153,.12); }
+
+.fc__breakdown { border-top: 1px solid var(--border); padding-top: var(--sp-4); }
+.fc__row { display: grid; grid-template-columns: 90px 1fr 72px; align-items: center; gap: var(--sp-3); padding: 5px 0; }
+.fc__cat { font-size: 12.5px; color: var(--fg-muted); }
+.fc__bar { height: 8px; border-radius: 999px; background: var(--muted); overflow: hidden; }
+.fc__bar span { display: block; height: 100%; border-radius: 999px; transition: width .5s ease; }
+.fc__amt { font-size: 12.5px; text-align: right; color: var(--fg); }
